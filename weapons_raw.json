@@ -1,0 +1,1193 @@
+{
+  "weapons": [
+    {
+      "name": "AWPer Hand",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Air Strike",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Ali Baba's Wee Booties",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Ambassador",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Amputator",
+      "classes": [
+        "Medic"
+      ]
+    },
+    {
+      "name": "Ap-Sap",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Apoco-Fists",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Atomizer",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Axtinguisher",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "B.A.S.E. Jumper",
+      "classes": [
+        "Demoman",
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Baby Face's Blaster",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Back Scatter",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Back Scratcher",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Backburner",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Bat",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Batsaber",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Battalion's Backup",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Bazaar Bargain",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Beggar's Bazooka",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Big Earner",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Big Kill",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Black Box",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Black Rose",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Blutsauger",
+      "classes": [
+        "Medic"
+      ]
+    },
+    {
+      "name": "Bonesaw",
+      "classes": [
+        "Medic"
+      ]
+    },
+    {
+      "name": "Bonk! Atomic Punch",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Bootlegger",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Boston Basher",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Bottle",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Brass Beast",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Bread Bite",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Buff Banner",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Buffalo Steak Sandvich",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Bushwacka",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "C.A.P.P.E.R",
+      "classes": [
+        "Engineer",
+        "Scout"
+      ]
+    },
+    {
+      "name": "Candy Cane",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Chargin' Targe",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Claidheamh Mòr",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Classic",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Cleaner's Carbine",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Cloak and Dagger",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Concheror",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Conniver's Kunai",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Cow Mangler 5000",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Cozy Camper",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Crit-a-Cola",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Crusader's Crossbow",
+      "classes": [
+        "Medic"
+      ]
+    },
+    {
+      "name": "Dalokohs Bar",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Darwin's Danger Shield",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Dead Ringer",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Deflector",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Degreaser",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Detonator",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Diamondback",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Direct Hit",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Disciplinary Action",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Disguise Kit",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Dragon's Fury",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Enforcer",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Enthusiast's Timepiece",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Equalizer",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Escape Plan",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Eureka Effect",
+      "classes": [
+        "Engineer"
+      ]
+    },
+    {
+      "name": "Eviction Notice",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Eyelander",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Family Business",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Fan O'War",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Fire Axe",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Fishcake",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Fists",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Fists of Steel",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Flame Thrower",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Flare Gun",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Flying Guillotine",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Force-a-Nature",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Fortified Compound",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Frontier Justice",
+      "classes": [
+        "Engineer"
+      ]
+    },
+    {
+      "name": "Gas Passer",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Giger Counter",
+      "classes": [
+        "Engineer"
+      ]
+    },
+    {
+      "name": "Gloves of Running Urgently",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Golden Wrench",
+      "classes": [
+        "Engineer"
+      ]
+    },
+    {
+      "name": "Grenade Launcher",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Gunboats",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Gunslinger",
+      "classes": [
+        "Engineer"
+      ]
+    },
+    {
+      "name": "Half-Zatoichi",
+      "classes": [
+        "Demoman",
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Hitman's Heatmaker",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Holiday Punch",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Holy Mackerel",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Homewrecker",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Horseless Headless Horsemann's Headtaker",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Hot Hand",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Huntsman",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Huo-Long Heater",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Invis Watch",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Iron Bomber",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Iron Curtain",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Jag",
+      "classes": [
+        "Engineer"
+      ]
+    },
+    {
+      "name": "Jarate",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Killing Gloves of Boxing",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Knife",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Kritzkrieg",
+      "classes": [
+        "Medic"
+      ]
+    },
+    {
+      "name": "Kukri",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "L'Etranger",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Liberty Launcher",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Loch-n-Load",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Lollichop",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Loose Cannon",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Lugermorph",
+      "classes": [
+        "Engineer",
+        "Scout"
+      ]
+    },
+    {
+      "name": "Machina",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Mad Milk",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Manmelter",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Mantreads",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Market Gardener",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Maul",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Medi Gun",
+      "classes": [
+        "Medic"
+      ]
+    },
+    {
+      "name": "Minigun",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Mutated Milk",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Natascha",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Neon Annihilator",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Nessie's Nine Iron",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Nostromo Napalmer",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Original",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Overdose",
+      "classes": [
+        "Medic"
+      ]
+    },
+    {
+      "name": "PDA",
+      "classes": [
+        "Engineer"
+      ]
+    },
+    {
+      "name": "Pain Train",
+      "classes": [
+        "Demoman",
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Panic Attack",
+      "classes": [
+        "Engineer",
+        "Heavy",
+        "Pyro",
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Persian Persuader",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Phlogistinator",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Pistol",
+      "classes": [
+        "Engineer",
+        "Scout"
+      ]
+    },
+    {
+      "name": "Pomson 6000",
+      "classes": [
+        "Engineer"
+      ]
+    },
+    {
+      "name": "Postal Pummeler",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Powerjack",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Pretty Boy's Pocket Pistol",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Quick-Fix",
+      "classes": [
+        "Medic"
+      ]
+    },
+    {
+      "name": "Quickiebomb Launcher",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Quäckenbirdt",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Rainblower",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Razorback",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Red-Tape Recorder",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Rescue Ranger",
+      "classes": [
+        "Engineer"
+      ]
+    },
+    {
+      "name": "Reserve Shooter",
+      "classes": [
+        "Pyro",
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Revolver",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Righteous Bison",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Robo-Sandvich",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Rocket Jumper",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Rocket Launcher",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "SMG",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Sandman",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Sandvich",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Sapper",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Scattergun",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Scorch Shot",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Scotsman's Skullcutter",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Scottish Handshake",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Scottish Resistance",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Second Banana",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Self-Aware Beauty Mark",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Shahanshah",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Sharp Dresser",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Sharpened Volcano Fragment",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Shooting Star",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Short Circuit",
+      "classes": [
+        "Engineer"
+      ]
+    },
+    {
+      "name": "Shortstop",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Shotgun",
+      "classes": [
+        "Engineer",
+        "Heavy",
+        "Pyro",
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Shovel",
+      "classes": [
+        "Soldier"
+      ]
+    },
+    {
+      "name": "Snack Attack",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Sniper Rifle",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Soda Popper",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Solemn Vow",
+      "classes": [
+        "Medic"
+      ]
+    },
+    {
+      "name": "Southern Hospitality",
+      "classes": [
+        "Engineer"
+      ]
+    },
+    {
+      "name": "Splendid Screen",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Spy-Cicle",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Sticky Jumper",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Stickybomb Launcher",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Sun-on-a-Stick",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Sydney Sleeper",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Syringe Gun",
+      "classes": [
+        "Medic"
+      ]
+    },
+    {
+      "name": "Thermal Thruster",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Third Degree",
+      "classes": [
+        "Pyro"
+      ]
+    },
+    {
+      "name": "Three-Rune Blade",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Tide Turner",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Tomislav",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Tribalman's Shiv",
+      "classes": [
+        "Sniper"
+      ]
+    },
+    {
+      "name": "Ullapool Caber",
+      "classes": [
+        "Demoman"
+      ]
+    },
+    {
+      "name": "Unarmed Combat",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Vaccinator",
+      "classes": [
+        "Medic"
+      ]
+    },
+    {
+      "name": "Vita-Saw",
+      "classes": [
+        "Medic"
+      ]
+    },
+    {
+      "name": "Wanga Prick",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Warrior's Spirit",
+      "classes": [
+        "Heavy"
+      ]
+    },
+    {
+      "name": "Widowmaker",
+      "classes": [
+        "Engineer"
+      ]
+    },
+    {
+      "name": "Winger",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Wrangler",
+      "classes": [
+        "Engineer"
+      ]
+    },
+    {
+      "name": "Wrap Assassin",
+      "classes": [
+        "Scout"
+      ]
+    },
+    {
+      "name": "Wrench",
+      "classes": [
+        "Engineer"
+      ]
+    },
+    {
+      "name": "Your Eternal Reward",
+      "classes": [
+        "Spy"
+      ]
+    },
+    {
+      "name": "Übersaw",
+      "classes": [
+        "Medic"
+      ]
+    }
+  ]
+}
