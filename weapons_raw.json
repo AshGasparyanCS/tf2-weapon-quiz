@@ -303,12 +303,6 @@
       ]
     },
     {
-      "name": "Deflector",
-      "classes": [
-        "Heavy"
-      ]
-    },
-    {
       "name": "Degreaser",
       "classes": [
         "Pyro"

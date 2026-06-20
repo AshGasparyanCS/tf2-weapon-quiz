@@ -355,13 +355,6 @@ window.WEAPONS = [
     ]
   },
   {
-    "file": "Deflector.png",
-    "name": "Deflector",
-    "classes": [
-      "Heavy"
-    ]
-  },
-  {
     "file": "Degreaser.png",
     "name": "Degreaser",
     "classes": [
